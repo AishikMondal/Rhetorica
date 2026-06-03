@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* Gothic / Old English font for headings */
+.font-gothic {
+  font-family: "Pirata One", cursive;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500; /* font-medium */
+  background-color: #f1f5f9; /* bg-slate-100 */
+  color: #1e293b; /* text-slate-800 */
+}
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Countdown digit tile */
+.digit-card {
+  background: #111;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 2.5rem;
+  font-weight: 700;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: -1px;
+  font-family: "Montserrat", sans-serif;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-\\[fade-in-up_1s_ease-out_forwards\\] {
+  animation: fade-in-up 1s ease-out forwards;
+}
+
+@media (min-width: 640px) {
+  .digit-card {
+    width: 90px;
+    height: 90px;
+    font-size: 3rem;
+  }
+}
